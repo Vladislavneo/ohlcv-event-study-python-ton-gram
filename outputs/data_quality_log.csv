@@ -1,0 +1,241 @@
+﻿check,symbol,date,file,source_url,bytes,sha256,expected_sha256,status,details
+archive_download_and_checksum,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-04-08.zip,712207.0,23bd3190ecb59ca3391438ca78f26074a343d6559dd08683491ce3b8d8c37e00,23bd3190ecb59ca3391438ca78f26074a343d6559dd08683491ce3b8d8c37e00,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-04-09.zip,776563.0,d87b4171aaae734cb438373adab64c89b85a40096c4a4b8a48fecf4fefb8f2b3,d87b4171aaae734cb438373adab64c89b85a40096c4a4b8a48fecf4fefb8f2b3,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-04-10.zip,741130.0,7192927d8753996feb83d6bf132f64e0416b7e593c568483e851994f6c98514d,7192927d8753996feb83d6bf132f64e0416b7e593c568483e851994f6c98514d,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-04-22.zip,1196147.0,f23d080fcb1ad4463ca28d9e9f9299fc8555106fa009de41ea30174324483491,f23d080fcb1ad4463ca28d9e9f9299fc8555106fa009de41ea30174324483491,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-04-23.zip,1083781.0,9d4e9eddfa42d7ea3c10c5a8aa5525f35a2f3ce7359b3a206ab2e2984384c712,9d4e9eddfa42d7ea3c10c5a8aa5525f35a2f3ce7359b3a206ab2e2984384c712,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-04-24.zip,1105753.0,302519c69bf5af6c4a2891e89979bd7d8fd64a92dc9f049f44c368d6ae703c6f,302519c69bf5af6c4a2891e89979bd7d8fd64a92dc9f049f44c368d6ae703c6f,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-05-03.zip,693893.0,9d256a5d016dae0ef39b65134574a51e35b4eaf1c50d9a690a3eb4854f6e0e13,9d256a5d016dae0ef39b65134574a51e35b4eaf1c50d9a690a3eb4854f6e0e13,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-05-04.zip,986674.0,dcabbbb06a69aaf8c6a30d495274d045b1adb65347c7233b55aedb94b9745b09,dcabbbb06a69aaf8c6a30d495274d045b1adb65347c7233b55aedb94b9745b09,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-05-05.zip,1831820.0,6fc4b207e7277daf223c97448ae0fcb03c822e9e33627c27eb19125e0cba2bf9,6fc4b207e7277daf223c97448ae0fcb03c822e9e33627c27eb19125e0cba2bf9,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-05-31.zip,951281.0,ca255b94b4d2467ea082589f26f076d0256845acee28270901f5867bd8f0284f,ca255b94b4d2467ea082589f26f076d0256845acee28270901f5867bd8f0284f,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-06-01.zip,1363823.0,d1a1c5913a028dc5567ac4d2c26cca108e09f113670b4a4e597e7bdf05b45259,d1a1c5913a028dc5567ac4d2c26cca108e09f113670b4a4e597e7bdf05b45259,PASS,Official checksum verified
+archive_download_and_checksum,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,https://data.binance.vision/data/spot/daily/klines/TONUSDT/1s/TONUSDT-1s-2026-06-02.zip,1226771.0,517af23e9723dcf23654d102ceb413a9209bd2b345aba2019ae352eeb9119a32,517af23e9723dcf23654d102ceb413a9209bd2b345aba2019ae352eeb9119a32,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-04-08.zip,2501994.0,ababae73b461921a79b554957da60e21298f2dcd4c3f0534013c00aaa4e6eff0,ababae73b461921a79b554957da60e21298f2dcd4c3f0534013c00aaa4e6eff0,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-04-09.zip,2417011.0,76fe5aa0f0c2746c24f12cde4902a506efd091ab8018ca89e2299aba1c37aab6,76fe5aa0f0c2746c24f12cde4902a506efd091ab8018ca89e2299aba1c37aab6,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-04-10.zip,2385611.0,6e64f9ba0d3cec2ad1cfb5a17daa72059f8fb7caeca25d3f3aa827bbbcb6f3dd,6e64f9ba0d3cec2ad1cfb5a17daa72059f8fb7caeca25d3f3aa827bbbcb6f3dd,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-04-22.zip,2590735.0,87ee3cbca125cf8aade6177107260c5911271624984cbe72850b43b9d6805fd0,87ee3cbca125cf8aade6177107260c5911271624984cbe72850b43b9d6805fd0,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-04-23.zip,2453005.0,f51a584c136c1e2fdd41e8690f36faeab936e301f7f60cd1fa5286a0a6f75106,f51a584c136c1e2fdd41e8690f36faeab936e301f7f60cd1fa5286a0a6f75106,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-04-24.zip,2302178.0,6159bc973b9030ab1cd711c9a25d450de929688878f55c3b451fadf0cee4cde1,6159bc973b9030ab1cd711c9a25d450de929688878f55c3b451fadf0cee4cde1,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-05-03.zip,1953061.0,d9a02ab46c720294d70e517dfc74b37ce7e425a24cdca61792b593baae904b1e,d9a02ab46c720294d70e517dfc74b37ce7e425a24cdca61792b593baae904b1e,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-05-04.zip,2494902.0,2e1c754e0b0dc23dd5e0a9144f6df3e44b6f5e7974bae2f68762c19a10be983f,2e1c754e0b0dc23dd5e0a9144f6df3e44b6f5e7974bae2f68762c19a10be983f,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-05-05.zip,2395547.0,7fd2278bd004749de9255d3dfc644d5709f1fe697fb1e1a75b34946f7a92312e,7fd2278bd004749de9255d3dfc644d5709f1fe697fb1e1a75b34946f7a92312e,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-05-31.zip,1932047.0,e5a6258826696f5c7d9c3823ac3874b942d8ee2615a0056643ac91c6ac097c23,e5a6258826696f5c7d9c3823ac3874b942d8ee2615a0056643ac91c6ac097c23,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-06-01.zip,2453311.0,b66d4fbbd2fc02c240ac819734640a5da472d2197c99f7ef04abac583d095478,b66d4fbbd2fc02c240ac819734640a5da472d2197c99f7ef04abac583d095478,PASS,Official checksum verified
+archive_download_and_checksum,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-06-02.zip,2751842.0,21dedbb2ac4de6de98d5d9ee4293cd6218c6bf8e1dbeac9a772888431d93104e,21dedbb2ac4de6de98d5d9ee4293cd6218c6bf8e1dbeac9a772888431d93104e,PASS,Official checksum verified
+row_count_86400,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,PASS,2026-04-08 00:00:00+00:00 to 2026-04-08 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,INFO,count=77029; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-04-08,TONUSDT-1s-2026-04-08.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,PASS,2026-04-09 00:00:00+00:00 to 2026-04-09 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,INFO,count=74071; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-04-09,TONUSDT-1s-2026-04-09.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,PASS,2026-04-10 00:00:00+00:00 to 2026-04-10 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,INFO,count=75655; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-04-10,TONUSDT-1s-2026-04-10.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,PASS,2026-04-22 00:00:00+00:00 to 2026-04-22 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,INFO,count=44695; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-04-22,TONUSDT-1s-2026-04-22.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,PASS,2026-04-23 00:00:00+00:00 to 2026-04-23 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,INFO,count=52543; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-04-23,TONUSDT-1s-2026-04-23.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,PASS,2026-04-24 00:00:00+00:00 to 2026-04-24 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,INFO,count=51406; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-04-24,TONUSDT-1s-2026-04-24.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,PASS,2026-05-03 00:00:00+00:00 to 2026-05-03 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,INFO,count=77831; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-05-03,TONUSDT-1s-2026-05-03.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,PASS,2026-05-04 00:00:00+00:00 to 2026-05-04 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,INFO,count=64831; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-05-04,TONUSDT-1s-2026-05-04.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,PASS,2026-05-05 00:00:00+00:00 to 2026-05-05 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,INFO,count=28301; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-05-05,TONUSDT-1s-2026-05-05.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,PASS,2026-05-31 00:00:00+00:00 to 2026-05-31 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,INFO,count=66669; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-05-31,TONUSDT-1s-2026-05-31.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,PASS,2026-06-01 00:00:00+00:00 to 2026-06-01 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,INFO,count=48396; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-06-01,TONUSDT-1s-2026-06-01.zip,,,,,PASS,microseconds UTC
+row_count_86400,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,PASS,rows=86400
+timestamp_unique,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,PASS,duplicates=0
+timestamp_sorted,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,PASS,ascending open time
+one_second_frequency,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,PASS,2026-06-02 00:00:00+00:00 to 2026-06-02 23:59:59+00:00
+candle_label_is_open_time,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,INFO,count=53173; carried prices are expected Binance kline behavior
+timestamp_unit,TONUSDT,2026-06-02,TONUSDT-1s-2026-06-02.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,PASS,2026-04-08 00:00:00+00:00 to 2026-04-08 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,INFO,count=7703; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-04-08,BTCUSDT-1s-2026-04-08.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,PASS,2026-04-09 00:00:00+00:00 to 2026-04-09 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,INFO,count=10506; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-04-09,BTCUSDT-1s-2026-04-09.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,PASS,2026-04-10 00:00:00+00:00 to 2026-04-10 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,INFO,count=9723; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-04-10,BTCUSDT-1s-2026-04-10.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,PASS,2026-04-22 00:00:00+00:00 to 2026-04-22 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,INFO,count=5661; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-04-22,BTCUSDT-1s-2026-04-22.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,PASS,2026-04-23 00:00:00+00:00 to 2026-04-23 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,INFO,count=9016; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-04-23,BTCUSDT-1s-2026-04-23.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,PASS,2026-04-24 00:00:00+00:00 to 2026-04-24 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,INFO,count=11183; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-04-24,BTCUSDT-1s-2026-04-24.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,PASS,2026-05-03 00:00:00+00:00 to 2026-05-03 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,INFO,count=16707; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-05-03,BTCUSDT-1s-2026-05-03.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,PASS,2026-05-04 00:00:00+00:00 to 2026-05-04 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,INFO,count=7989; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-05-04,BTCUSDT-1s-2026-05-04.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,PASS,2026-05-05 00:00:00+00:00 to 2026-05-05 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,INFO,count=8188; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-05-05,BTCUSDT-1s-2026-05-05.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,PASS,2026-05-31 00:00:00+00:00 to 2026-05-31 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,INFO,count=18845; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-05-31,BTCUSDT-1s-2026-05-31.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,PASS,2026-06-01 00:00:00+00:00 to 2026-06-01 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,INFO,count=9299; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-06-01,BTCUSDT-1s-2026-06-01.zip,,,,,PASS,microseconds UTC
+row_count_86400,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,PASS,rows=86400
+timestamp_unique,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,PASS,duplicates=0
+timestamp_sorted,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,PASS,ascending open time
+one_second_frequency,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,PASS,non_1s_gaps=0
+utc_day_bounds,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,PASS,2026-06-02 00:00:00+00:00 to 2026-06-02 23:59:59+00:00
+candle_label_is_open_time,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,PASS,close_minus_open_raw=[999999]
+ohlcv_consistency,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,PASS,bad_rows=0
+zero_volume_seconds,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,INFO,count=4525; carried prices are expected Binance kline behavior
+timestamp_unit,BTCUSDT,2026-06-02,BTCUSDT-1s-2026-06-02.zip,,,,,PASS,microseconds UTC

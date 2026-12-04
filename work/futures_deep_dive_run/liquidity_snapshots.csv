@@ -1,0 +1,9 @@
+telegram_id,step,snapshot_side,snapshot_time_utc,delta_seconds_from_event,bid_notional_within_minus_0_2pct,ask_notional_within_plus_0_2pct,2000_notional_as_pct_of_ask_bucket,caveat
+482,1,before,2026-04-09 14:08:01+00:00,-86.0,69819.4622,71651.14538,2.7913022037443387,"coarse percentage-depth snapshot, not top-of-book and not a millisecond snapshot"
+482,1,after,2026-04-09 14:10:33+00:00,66.0,61722.80306,62767.01513,3.186386983446157,"coarse percentage-depth snapshot, not top-of-book and not a millisecond snapshot"
+499,2,before,2026-04-23 17:12:31+00:00,-28.0,76144.99237,89190.64455,2.242387651856027,"coarse percentage-depth snapshot, not top-of-book and not a millisecond snapshot"
+499,2,after,2026-04-23 17:13:32+00:00,33.0,63148.84266,71747.71132,2.7875453630567457,"coarse percentage-depth snapshot, not top-of-book and not a millisecond snapshot"
+501,3,before,2026-05-04 14:54:31+00:00,-12.0,76663.44221,68223.91453,2.931523372380726,"coarse percentage-depth snapshot, not top-of-book and not a millisecond snapshot"
+501,3,after,2026-05-04 14:55:00+00:00,17.0,72145.06277,67891.27821,2.9458865007867994,"coarse percentage-depth snapshot, not top-of-book and not a millisecond snapshot"
+521,4,before,2026-06-01 15:40:04+00:00,-9.0,172161.80893,109175.94898,1.8319053039478328,"coarse percentage-depth snapshot, not top-of-book and not a millisecond snapshot"
+521,4,after,2026-06-01 15:40:38+00:00,25.0,52228.08776,31105.04143,6.4298258676198135,"coarse percentage-depth snapshot, not top-of-book and not a millisecond snapshot"

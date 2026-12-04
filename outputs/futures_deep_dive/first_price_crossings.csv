@@ -1,0 +1,5 @@
+telegram_id,step,pre_event_futures_price,first_above_pre_event_ms,first_above_price,first_below_pre_event_ms,first_below_price,first_observed_cross_direction,timestamp_caveat
+482,1,1.22,22860.0,1.2201,4128.0,1.2199,down_before_up,Telegram publication time is second-resolved; sub-second ordering is nominal
+499,2,1.3266,1571.0,1.3267,21714.0,1.3265,up_before_down,Telegram publication time is second-resolved; sub-second ordering is nominal
+501,3,1.3773,2844.0,1.3777,,,up_only_within_60s,Telegram publication time is second-resolved; sub-second ordering is nominal
+521,4,1.9982,276.0,1.9983,2351.0,1.9981,up_before_down,Telegram publication time is second-resolved; sub-second ordering is nominal

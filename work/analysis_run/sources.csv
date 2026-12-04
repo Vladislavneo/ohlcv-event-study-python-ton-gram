@@ -1,0 +1,16 @@
+﻿source,relevance,url
+Binance public market data,Official daily Binance Spot 1-second kline archives used for TONUSDT and BTCUSDT.,https://github.com/binance/binance-public-data/blob/master/README.md
+Binance Spot API kline specification,"Defines kline fields, UTC default, and supported 1-second interval.",https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md#klinecandlestick-data
+Durov post 482,First MTONGA step and sub-second upgrade announcement.,https://t.me/durov/482
+Durov post 499,Sixfold fee-cut announcement.,https://t.me/durov/499
+Durov post 501,"Third step: fees, Telegram validator role, and technical focus.",https://t.me/durov/501
+Durov post 521,Fourth step: Toncoin/TON to Gram/GRAM naming proposal.,https://t.me/durov/521
+TON sub-second documentation,Mainnet timing and technical context for the first step.,https://docs.ton.org/subsecond
+TON Core channel,"Fee-reduction rollout, validator vote, and later network updates.",https://t.me/s/toncore
+TON official channel,Community vote and implementation of the Gram rename.,https://t.me/s/toncoin?after=2379
+TON website,Current official distinction between TON blockchain and Gram/GRAM currency.,https://www.ton.org/en
+Bybit rebrand schedule,Venue-specific TON and GRAM delisting/listing dates demonstrating that ticker continuity differs by venue.,https://announcements.bybit.com/en/article/bybit-to-support-toncoin-ton-rebrand-and-ticker-change-to-gram-gram--blt617f4bf48950ab77/
+OKX rebrand schedule,Venue-specific TON delisting and GRAM listing schedule.,https://www.okx.com/en-ae/help/okx-to-support-ton-crypto-migration
+April 9 broad-market context,Contemporaneous report on Bitcoin and risk assets amid uncertainty around the Iran ceasefire.,https://ca.investing.com/news/stock-market-news/bitcoin-slips-below-71k-amid-doubts-over-iran-ceasefire-4556079
+April 23 broad-market context,"Reuters market report noting war concerns, oil moves, and a contemporaneous Bitcoin decline.",https://www.kitco.com/news/off-the-wire/2026-04-23/us-world-shares-ease-oil-climbs-investors-juggle-war-worries-mixed
+Early-June broad crypto context,"Reuters-based report on Bitcoin weakness, ETF outflows, and market-wide liquidations after the fourth event.",https://m.economictimes.com/markets/cryptocurrency/crypto-news/bitcoin-falls-12-in-a-week-drops-below-key-70k-level-as-etf-outflows-accelerate/amp_articleshow/131478285.cms

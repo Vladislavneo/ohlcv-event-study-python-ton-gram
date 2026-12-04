@@ -1,0 +1,9 @@
+item,url
+Binance public archive schema and checksums,https://github.com/binance/binance-public-data/blob/master/README.md
+Binance public archive,https://data.binance.vision/
+Binance USD-M Futures developer docs,https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/Introduction
+"Binance perpetual futures, mark price, funding and liquidation concepts",https://academy.binance.com/en/articles/what-are-perpetual-futures-contracts
+Binance fee calculation and maker/taker distinction,https://academy.binance.com/en/articles/how-to-calculate-transaction-fees-on-binance
+Bybit primary explanation of mark price,https://www.bybit.com/en/help-center/article/Mark-Price-Calculation-Perpetual-Expiry-Contracts
+"Bybit execution, slippage and liquidation FAQ",https://www.bybit.com/en/help-center/article/FAQ-Order-Execution-and-Liquidation
+Telegram MTProto update delivery,https://core.telegram.org/api/updates
