@@ -1,0 +1,28 @@
+# Local scratch workspace (raw archives, node_modules, intermediate runs, duplicates)
+work/
+# Raw market data downloaded by the scripts (re-downloadable, checksum-verified)
+data/
+futures_raw/
+**/data/
+**/futures_raw/
+# Fresh run outputs produced by the scripts (published results live in outputs/)
+analysis_outputs/
+futures_deep_dive_run/
+# Large bundles duplicating the repository contents
+*.zip
+*.inspect.ndjson
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+# Node
+node_modules/
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+~$*.xlsx
